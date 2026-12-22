@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 240 240" role="img" aria-label="知渡"><defs>
+<linearGradient id="bg" x1=".25" x2=".65" y2="1"><stop stop-color="#50d8de"/><stop offset=".52" stop-color="#079eba"/><stop offset="1" stop-color="#064783"/></linearGradient>
+<linearGradient id="w" x2=".25" y2="1"><stop stop-color="#fff"/><stop offset=".63" stop-color="#f8fcff"/><stop offset="1" stop-color="#dcedff"/></linearGradient>
+<linearGradient id="p" x2="0" y2="1"><stop stop-color="#d4f4ff"/><stop offset="1" stop-color="#78adff"/></linearGradient>
+<linearGradient id="cream" x2="0" y2="1"><stop stop-color="#fffcf5"/><stop offset="1" stop-color="#f9e4bf"/></linearGradient>
+<linearGradient id="rim" x2="0" y2="1"><stop stop-color="#ffffff" stop-opacity=".52"/><stop offset="1" stop-color="#ffffff" stop-opacity=".04"/></linearGradient>
+</defs><rect x="2" y="2" width="236" height="236" rx="56" fill="url(#bg)"/><rect x="3" y="3" width="234" height="234" rx="55" fill="none" stroke="url(#rim)" stroke-width="2.5"/><circle cx="166" cy="73" r="27" fill="#ffda80"/>
+<path d="M118 37Q122 30 125 40L124 157C105 141 75 134 43 140Q36 141 41 134Z" fill="url(#w)"/>
+<path d="M135 78Q136 72 142 81L199 139Q204 145 195 144Q165 138 135 157Z" fill="#abf1ff"/>
+<path d="M32 155Q72 144 113 165Q128 173 147 164Q179 149 209 158Q183 194 148 198L95 198Q60 194 32 155Z" fill="url(#w)"/></svg>

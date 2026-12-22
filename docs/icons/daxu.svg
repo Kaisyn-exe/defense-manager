@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 240 240" role="img" aria-label="答序"><defs>
+<linearGradient id="bg" x1=".25" x2=".65" y2="1"><stop stop-color="#5bbaff"/><stop offset=".52" stop-color="#2272ff"/><stop offset="1" stop-color="#103bc6"/></linearGradient>
+<linearGradient id="w" x2=".25" y2="1"><stop stop-color="#fff"/><stop offset=".63" stop-color="#f8fcff"/><stop offset="1" stop-color="#dcedff"/></linearGradient>
+<linearGradient id="p" x2="0" y2="1"><stop stop-color="#d4f4ff"/><stop offset="1" stop-color="#78adff"/></linearGradient>
+<linearGradient id="cream" x2="0" y2="1"><stop stop-color="#fffcf5"/><stop offset="1" stop-color="#f9e4bf"/></linearGradient>
+<linearGradient id="rim" x2="0" y2="1"><stop stop-color="#ffffff" stop-opacity=".52"/><stop offset="1" stop-color="#ffffff" stop-opacity=".04"/></linearGradient>
+</defs><rect x="2" y="2" width="236" height="236" rx="56" fill="url(#bg)"/><rect x="3" y="3" width="234" height="234" rx="55" fill="none" stroke="url(#rim)" stroke-width="2.5"/><g transform="rotate(-13 120 120)"><rect x="42" y="52" width="130" height="152" rx="26" fill="#8edcff" opacity=".78"/></g>
+<rect x="55" y="43" width="130" height="155" rx="26" fill="url(#p)" transform="rotate(-5 120 120)"/>
+<g transform="rotate(7 132 116)"><rect x="71" y="35" width="129" height="158" rx="24" fill="url(#w)"/>
+<g fill="#1961ea"><rect x="92" y="60" width="52" height="10" rx="5"/>
+<circle cx="99" cy="94" r="7"/><rect x="117" y="88.5" height="11" width="62" rx="5.5"/><circle cx="99" cy="123" r="7"/><rect x="117" y="117.5" height="11" width="48" rx="5.5"/><circle cx="99" cy="152" r="7"/><rect x="117" y="146.5" height="11" width="58" rx="5.5"/></g></g></svg>

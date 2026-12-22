@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 240 240" role="img" aria-label="砚言"><defs>
+<linearGradient id="bg" x1=".25" x2=".65" y2="1"><stop stop-color="#655d99"/><stop offset=".52" stop-color="#332f5b"/><stop offset="1" stop-color="#141731"/></linearGradient>
+<linearGradient id="w" x2=".25" y2="1"><stop stop-color="#fff"/><stop offset=".63" stop-color="#f8fcff"/><stop offset="1" stop-color="#dcedff"/></linearGradient>
+<linearGradient id="p" x2="0" y2="1"><stop stop-color="#d4f4ff"/><stop offset="1" stop-color="#78adff"/></linearGradient>
+<linearGradient id="cream" x2="0" y2="1"><stop stop-color="#fffcf5"/><stop offset="1" stop-color="#f9e4bf"/></linearGradient>
+<linearGradient id="rim" x2="0" y2="1"><stop stop-color="#ffffff" stop-opacity=".52"/><stop offset="1" stop-color="#ffffff" stop-opacity=".04"/></linearGradient>
+</defs><rect x="2" y="2" width="236" height="236" rx="56" fill="url(#bg)"/><rect x="3" y="3" width="234" height="234" rx="55" fill="none" stroke="url(#rim)" stroke-width="2.5"/><path fill="url(#cream)" d="M120 37C171 37 207 69 207 111C207 155 170 186 120 186C111 186 102 185 94 183L58 202Q49 206 51 194L57 163C41 149 33 132 33 111C33 69 70 37 120 37Z"/>
+<path d="M116 63L77 125Q88 136 93 155H147Q151 137 163 125L124 63V110A13 13 0 1 1 116 110Z" fill="#322c56"/><rect x="93" y="161" width="54" height="8" rx="4" fill="#322c56"/></svg>
