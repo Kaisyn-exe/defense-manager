@@ -1,0 +1,10 @@
+# Windows x64 运行依赖（不可直接套用 Mac 的 PyObjC 依赖清单）
+# 说明：本清单基于 pywebview 6.2.1 官方 Windows EdgeChromium (WebView2) 依赖声明整理；
+# 尚未在真实 Windows x64 构建机执行 pip freeze 实测锁定，首次在 Windows 离线构建机搭建隔离 venv 后，
+# 请立即运行 `pip freeze > packaging/round10/requirements-windows.lock.txt` 锁定全部传递依赖版本与哈希。
+-r requirements-common.txt
+pythonnet>=3.0.3,<4.0
+clr-loader>=0.2.6
+cffi>=1.16.0
+pycparser>=2.21
+pywin32>=306; platform_system == "Windows"

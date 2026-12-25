@@ -1,0 +1,7 @@
+# 通用核心业务依赖（已基于本机验证环境锁定精确版本）
+bottle==0.13.5
+et_xmlfile==2.0.0
+openpyxl==3.1.5
+proxy_tools==0.1.0
+pywebview==6.2.1
+typing_extensions==4.16.0

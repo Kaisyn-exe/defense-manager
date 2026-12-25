@@ -1,0 +1,4 @@
+# 审计核心（jsonio/model/solver/checker/fixtures/selftest）只用 Python 3.11+ 标准库。
+# 仅 xlsx 导出与回读需要：
+openpyxl==3.1.5
+# 由 openpyxl 自动带入：et_xmlfile==2.0.0

@@ -1,0 +1,5 @@
+source/** -text
+*.defense binary
+*.icns binary
+*.ico binary
+*.png binary

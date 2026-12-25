@@ -1,0 +1,4 @@
+# 独立打包工具依赖（请安装至独立隔离构建 venv，禁止污染业务开发虚拟环境）
+# macOS 本机默认可零外网直接由 build_macos.py 构建自包含 .app；
+# Windows x64 打包目录包需在独立 Windows 构建 venv 中安装 PyInstaller，并配合 Inno Setup 6（离线安装程序制作）。
+pyinstaller>=6.11.0,<7.0

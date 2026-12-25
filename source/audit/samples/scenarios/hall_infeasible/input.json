@@ -1,0 +1,81 @@
+{
+ "groups": [
+  {
+   "id": "G1",
+   "room": "模拟楼B1",
+   "teachers": [
+    "T01",
+    "T02",
+    "T03"
+   ],
+   "capacity": 3
+  },
+  {
+   "id": "G2",
+   "room": "模拟楼B2",
+   "teachers": [
+    "T04",
+    "T05",
+    "T06"
+   ],
+   "capacity": 3
+  },
+  {
+   "id": "G3",
+   "room": "模拟楼B3",
+   "teachers": [
+    "T07",
+    "T08",
+    "T09"
+   ],
+   "capacity": 3
+  }
+ ],
+ "students": [
+  {
+   "id": "001",
+   "name": "模拟霍1",
+   "advisor": "T01"
+  },
+  {
+   "id": "002",
+   "name": "模拟霍2",
+   "advisor": "T01"
+  },
+  {
+   "id": "003",
+   "name": "模拟霍3",
+   "advisor": "T01"
+  },
+  {
+   "id": "004",
+   "name": "模拟霍4",
+   "advisor": "T01"
+  },
+  {
+   "id": "005",
+   "name": "模拟霍5",
+   "advisor": "T01"
+  },
+  {
+   "id": "006",
+   "name": "模拟霍6",
+   "advisor": "T01"
+  },
+  {
+   "id": "007",
+   "name": "模拟霍7",
+   "advisor": "T01"
+  },
+  {
+   "id": "008",
+   "name": "模拟霍8",
+   "advisor": "T05"
+  },
+  {
+   "id": "009",
+   "name": "模拟霍9",
+   "advisor": "T05"
+  }
+ ]
+}

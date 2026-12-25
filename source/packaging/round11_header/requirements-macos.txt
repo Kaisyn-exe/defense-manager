@@ -1,0 +1,8 @@
+# macOS Apple Silicon (arm64) 运行依赖（已基于本机 desktop_app/.venv 实际验证环境锁定）
+-r requirements-common.txt
+pyobjc-core==13.1
+pyobjc-framework-Cocoa==13.1
+pyobjc-framework-Quartz==13.1
+pyobjc-framework-Security==13.1
+pyobjc-framework-UniformTypeIdentifiers==13.1
+pyobjc-framework-WebKit==13.1

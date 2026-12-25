@@ -1,0 +1,2143 @@
+{
+  "style_keys": [
+    "font",
+    "pt",
+    "bold",
+    "horizontal",
+    "vertical",
+    "wrap",
+    "left",
+    "top",
+    "right",
+    "bottom"
+  ],
+  "styles": [
+    [
+      "宋体",
+      18.0,
+      true,
+      "center",
+      "center",
+      false,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "宋体",
+      11.0,
+      false,
+      null,
+      null,
+      false,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "宋体",
+      16.0,
+      true,
+      "center",
+      "center",
+      false,
+      "thin",
+      "thin",
+      "thin",
+      "thin"
+    ],
+    [
+      "宋体",
+      16.0,
+      true,
+      "center",
+      "center",
+      true,
+      "thin",
+      "thin",
+      "thin",
+      "thin"
+    ],
+    [
+      "宋体",
+      11.0,
+      false,
+      "center",
+      "center",
+      false,
+      "thin",
+      "thin",
+      "thin",
+      "thin"
+    ],
+    [
+      "宋体",
+      14.0,
+      false,
+      "center",
+      "center",
+      true,
+      "thin",
+      "thin",
+      "thin",
+      "thin"
+    ],
+    [
+      "宋体",
+      14.0,
+      true,
+      "center",
+      "center",
+      true,
+      "thin",
+      "thin",
+      "thin",
+      "thin"
+    ],
+    [
+      "宋体",
+      14.0,
+      false,
+      "center",
+      "center",
+      false,
+      "thin",
+      "thin",
+      "thin",
+      "thin"
+    ],
+    [
+      "宋体",
+      11.0,
+      false,
+      null,
+      "center",
+      false,
+      "thin",
+      "thin",
+      "thin",
+      "thin"
+    ],
+    [
+      "宋体",
+      11.0,
+      false,
+      null,
+      null,
+      false,
+      "thin",
+      null,
+      "thin",
+      null
+    ],
+    [
+      "宋体",
+      11.0,
+      false,
+      null,
+      null,
+      false,
+      "thin",
+      null,
+      "thin",
+      "thin"
+    ],
+    [
+      "宋体",
+      18.0,
+      true,
+      "center",
+      "center",
+      true,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "宋体",
+      18.0,
+      true,
+      "center",
+      "center",
+      false,
+      "thin",
+      "thin",
+      "thin",
+      "thin"
+    ],
+    [
+      "宋体",
+      11.0,
+      false,
+      null,
+      null,
+      false,
+      null,
+      "thin",
+      null,
+      "thin"
+    ],
+    [
+      "宋体",
+      11.0,
+      false,
+      null,
+      null,
+      false,
+      null,
+      "thin",
+      "thin",
+      "thin"
+    ],
+    [
+      "宋体",
+      14.0,
+      true,
+      "center",
+      "center",
+      false,
+      "thin",
+      "thin",
+      "thin",
+      "thin"
+    ],
+    [
+      "宋体",
+      14.0,
+      false,
+      null,
+      null,
+      false,
+      "thin",
+      "thin",
+      "thin",
+      "thin"
+    ],
+    [
+      "宋体",
+      14.0,
+      false,
+      "center",
+      "center",
+      false,
+      "thin",
+      "thin",
+      "thin",
+      null
+    ],
+    [
+      "宋体",
+      11.0,
+      false,
+      "center",
+      "center",
+      true,
+      "thin",
+      "thin",
+      "thin",
+      "thin"
+    ]
+  ],
+  "templates": {
+    "proposal_full": {
+      "source": "F03.1",
+      "sheet": "分组表最终版",
+      "headers": [
+        "序号",
+        "答辩教师",
+        "答辩教室",
+        "答辩秘书",
+        "指导老师",
+        "学生姓名",
+        "学号",
+        "专业班级",
+        "是否通过",
+        "备注"
+      ],
+      "widths": [
+        7.6635,
+        14.6635,
+        14.6635,
+        14.6635,
+        14.6635,
+        14.6635,
+        14.6635,
+        50.6635,
+        16.3365,
+        9.5
+      ],
+      "orientation": null,
+      "paper": null,
+      "margin_inches": {
+        "left": 0.75,
+        "right": 0.75,
+        "top": 1.0,
+        "bottom": 1.0,
+        "header": 0.5,
+        "footer": 0.5
+      },
+      "row_samples": {
+        "title": {
+          "height": 22.5,
+          "styles": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "header": {
+          "height": 20.25,
+          "styles": [
+            2,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "first": {
+          "height": 18.75,
+          "styles": [
+            4,
+            5,
+            6,
+            5,
+            7,
+            7,
+            7,
+            7,
+            8,
+            8
+          ]
+        },
+        "middle": {
+          "height": 18.75,
+          "styles": [
+            4,
+            9,
+            9,
+            9,
+            7,
+            7,
+            7,
+            7,
+            8,
+            8
+          ]
+        },
+        "last": {
+          "height": 18.75,
+          "styles": [
+            4,
+            10,
+            10,
+            10,
+            7,
+            7,
+            7,
+            7,
+            8,
+            8
+          ]
+        }
+      },
+      "first_block_merges": [
+        "A1:J1",
+        "B3:B37",
+        "C3:C37",
+        "D3:D37"
+      ]
+    },
+    "proposal_opinion": {
+      "source": "F03.2",
+      "sheet": "分组表最终版 (2)",
+      "headers": [
+        "序号",
+        "答辩教师",
+        "答辩教室",
+        "答辩秘书",
+        "学生姓名",
+        "学号",
+        "专业班级",
+        "是否通过",
+        "备注"
+      ],
+      "widths": [
+        7.6635,
+        14.6635,
+        14.6635,
+        14.6635,
+        14.6635,
+        14.6635,
+        50.6635,
+        16.3365,
+        9.5
+      ],
+      "orientation": null,
+      "paper": null,
+      "margin_inches": {
+        "left": 0.75,
+        "right": 0.75,
+        "top": 1.0,
+        "bottom": 1.0,
+        "header": 0.5,
+        "footer": 0.5
+      },
+      "row_samples": {
+        "title": {
+          "height": 22.5,
+          "styles": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "header": {
+          "height": 20.25,
+          "styles": [
+            2,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "first": {
+          "height": 18.75,
+          "styles": [
+            4,
+            5,
+            6,
+            5,
+            7,
+            7,
+            7,
+            8,
+            8
+          ]
+        },
+        "middle": {
+          "height": 18.75,
+          "styles": [
+            4,
+            9,
+            9,
+            9,
+            7,
+            7,
+            7,
+            8,
+            8
+          ]
+        },
+        "last": {
+          "height": 18.75,
+          "styles": [
+            4,
+            10,
+            10,
+            10,
+            7,
+            7,
+            7,
+            8,
+            8
+          ]
+        }
+      },
+      "first_block_merges": [
+        "A1:I1",
+        "B3:B37",
+        "C3:C37",
+        "D3:D37"
+      ]
+    },
+    "proposal_sign": {
+      "source": "F03.3",
+      "sheet": "签到表",
+      "headers": [
+        "序号",
+        "答辩教师",
+        "答辩教室",
+        "答辩秘书",
+        "指导老师",
+        "学生姓名",
+        "学号",
+        "专业班级",
+        "签到",
+        "备注"
+      ],
+      "widths": [
+        7.6635,
+        14.6635,
+        14.6635,
+        14.6635,
+        14.6635,
+        14.6635,
+        14.6635,
+        50.6635,
+        12.6635,
+        9.0
+      ],
+      "orientation": null,
+      "paper": null,
+      "margin_inches": {
+        "left": 0.75,
+        "right": 0.75,
+        "top": 1.0,
+        "bottom": 1.0,
+        "header": 0.5,
+        "footer": 0.5
+      },
+      "row_samples": {
+        "title": {
+          "height": 22.5,
+          "styles": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "header": {
+          "height": 20.25,
+          "styles": [
+            2,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "first": {
+          "height": 18.75,
+          "styles": [
+            4,
+            5,
+            6,
+            5,
+            7,
+            7,
+            7,
+            7,
+            8,
+            8
+          ]
+        },
+        "middle": {
+          "height": 18.75,
+          "styles": [
+            4,
+            9,
+            9,
+            9,
+            7,
+            7,
+            7,
+            7,
+            8,
+            8
+          ]
+        },
+        "last": {
+          "height": 18.75,
+          "styles": [
+            4,
+            10,
+            10,
+            10,
+            7,
+            7,
+            7,
+            7,
+            8,
+            8
+          ]
+        }
+      },
+      "first_block_merges": [
+        "A1:J1",
+        "B3:B37",
+        "C3:C37",
+        "D3:D37"
+      ]
+    },
+    "student6": {
+      "source": "F04.1",
+      "sheet": "学生",
+      "headers": [
+        "学号",
+        "姓名",
+        "专业班级",
+        "指导老师",
+        "答辩组别",
+        "答辩教室"
+      ]
+    },
+    "panels": {
+      "source": "F05.1",
+      "sheet": "答辩教师分组",
+      "headers": [
+        "组别",
+        "答辩组长",
+        "答辩组成员",
+        "答辩组成员",
+        "评阅专业（回避调整后）",
+        "答辩教室",
+        "答辩秘书"
+      ],
+      "widths": [
+        12.0,
+        14.0,
+        14.0,
+        14.0,
+        44.0,
+        18.0,
+        18.0
+      ],
+      "orientation": null,
+      "paper": null,
+      "margin_inches": {
+        "left": 0.75,
+        "right": 0.75,
+        "top": 1.0,
+        "bottom": 1.0,
+        "header": 0.5,
+        "footer": 0.5
+      },
+      "row_samples": {
+        "title": {
+          "height": 30.0,
+          "styles": [
+            11,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "header": {
+          "height": 24.0,
+          "styles": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "first": {
+          "height": 24.0,
+          "styles": [
+            5,
+            6,
+            5,
+            5,
+            5,
+            5,
+            5
+          ]
+        },
+        "middle": {
+          "height": 24.0,
+          "styles": [
+            5,
+            6,
+            5,
+            5,
+            5,
+            5,
+            5
+          ]
+        },
+        "last": {
+          "height": 24.0,
+          "styles": [
+            5,
+            6,
+            5,
+            5,
+            5,
+            5,
+            5
+          ]
+        }
+      },
+      "first_block_merges": [
+        "A1:G1"
+      ]
+    },
+    "teacher7": {
+      "source": "F09.1",
+      "sheet": "教师",
+      "headers": [
+        "姓名",
+        "所在组别",
+        "本人角色",
+        "答辩教室",
+        "同组教师",
+        "评阅专业",
+        "本组学生人数"
+      ]
+    },
+    "proposal_panel_legacy": {
+      "source": "F11.3",
+      "sheet": "分组表教师版",
+      "headers": [
+        "序号",
+        "答辩教师",
+        "答辩教室",
+        "答辩秘书",
+        "指导老师",
+        "学生姓名",
+        "学号",
+        "专业班级",
+        "是否通过",
+        "备注"
+      ],
+      "widths": [
+        7.625,
+        14.625,
+        14.625,
+        14.625,
+        14.625,
+        14.625,
+        14.625,
+        50.625,
+        12.625,
+        6.625
+      ],
+      "orientation": null,
+      "paper": null,
+      "margin_inches": {
+        "left": 0.75,
+        "right": 0.75,
+        "top": 1.0,
+        "bottom": 1.0,
+        "header": 0.5,
+        "footer": 0.5
+      },
+      "row_samples": {
+        "title": {
+          "height": 22.5,
+          "styles": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "header": {
+          "height": 20.25,
+          "styles": [
+            2,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "first": {
+          "height": 18.75,
+          "styles": [
+            4,
+            6,
+            6,
+            5,
+            7,
+            7,
+            7,
+            7,
+            8,
+            8
+          ]
+        },
+        "middle": {
+          "height": 18.75,
+          "styles": [
+            4,
+            9,
+            9,
+            9,
+            7,
+            7,
+            7,
+            7,
+            8,
+            8
+          ]
+        },
+        "last": {
+          "height": 18.75,
+          "styles": [
+            4,
+            10,
+            10,
+            10,
+            7,
+            7,
+            7,
+            7,
+            8,
+            8
+          ]
+        }
+      },
+      "first_block_merges": [
+        "A1:J1",
+        "B3:B24",
+        "C3:C24",
+        "D3:D24"
+      ]
+    },
+    "proposal_student_legacy": {
+      "source": "F11.4",
+      "sheet": "分组学生版",
+      "headers": [
+        "序号",
+        "答辩教师",
+        "答辩教室",
+        "答辩秘书",
+        "指导老师",
+        "学生姓名",
+        "学号",
+        "专业班级",
+        "是否通过",
+        "备注"
+      ],
+      "widths": [
+        7.625,
+        14.625,
+        14.625,
+        14.625,
+        14.625,
+        14.625,
+        14.625,
+        50.625,
+        12.625,
+        6.625
+      ],
+      "orientation": null,
+      "paper": null,
+      "margin_inches": {
+        "left": 0.75,
+        "right": 0.75,
+        "top": 1.0,
+        "bottom": 1.0,
+        "header": 0.5,
+        "footer": 0.5
+      },
+      "row_samples": {
+        "title": {
+          "height": 22.5,
+          "styles": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "header": {
+          "height": 20.25,
+          "styles": [
+            2,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "first": {
+          "height": 18.75,
+          "styles": [
+            4,
+            6,
+            6,
+            5,
+            7,
+            7,
+            7,
+            7,
+            8,
+            8
+          ]
+        },
+        "middle": {
+          "height": 18.75,
+          "styles": [
+            4,
+            9,
+            9,
+            9,
+            7,
+            7,
+            7,
+            7,
+            8,
+            8
+          ]
+        },
+        "last": {
+          "height": 18.75,
+          "styles": [
+            4,
+            10,
+            10,
+            10,
+            7,
+            7,
+            7,
+            7,
+            8,
+            8
+          ]
+        }
+      },
+      "first_block_merges": [
+        "A1:J1",
+        "B3:B24",
+        "C3:C24",
+        "D3:D24"
+      ]
+    },
+    "proposal_second": {
+      "source": "F12.1",
+      "sheet": "分组表最终版",
+      "headers": [
+        "序号",
+        "答辩教师",
+        "答辩教室",
+        "答辩秘书",
+        "指导老师",
+        "学生姓名",
+        "学号",
+        "专业班级",
+        "是否通过",
+        "备注"
+      ],
+      "widths": [
+        7.625,
+        14.625,
+        14.625,
+        14.625,
+        14.625,
+        14.625,
+        14.625,
+        50.625,
+        16.3365,
+        33.9712
+      ],
+      "orientation": null,
+      "paper": null,
+      "margin_inches": {
+        "left": 0.75,
+        "right": 0.75,
+        "top": 1.0,
+        "bottom": 1.0,
+        "header": 0.5,
+        "footer": 0.5
+      },
+      "row_samples": {
+        "title": {
+          "height": 22.5,
+          "styles": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "header": {
+          "height": 20.25,
+          "styles": [
+            2,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "first": {
+          "height": 18.75,
+          "styles": [
+            4,
+            5,
+            6,
+            5,
+            7,
+            7,
+            7,
+            7,
+            5,
+            5
+          ]
+        },
+        "middle": {
+          "height": 18.75,
+          "styles": [
+            4,
+            9,
+            9,
+            9,
+            7,
+            7,
+            7,
+            7,
+            5,
+            5
+          ]
+        },
+        "last": {
+          "height": 18.75,
+          "styles": [
+            4,
+            10,
+            10,
+            10,
+            7,
+            7,
+            7,
+            7,
+            5,
+            5
+          ]
+        }
+      },
+      "first_block_merges": [
+        "A1:J1",
+        "B3:B22",
+        "C3:C22",
+        "D3:D22"
+      ]
+    },
+    "sign_second": {
+      "source": "F12.2",
+      "sheet": "签到表",
+      "headers": [
+        "序号",
+        "答辩教师",
+        "答辩教室",
+        "答辩秘书",
+        "指导老师",
+        "学生姓名",
+        "学号",
+        "专业班级",
+        "签到",
+        "备注"
+      ],
+      "widths": [
+        7.625,
+        14.625,
+        14.625,
+        14.625,
+        14.625,
+        14.625,
+        14.625,
+        50.625,
+        12.625,
+        9.4519
+      ],
+      "orientation": null,
+      "paper": null,
+      "margin_inches": {
+        "left": 0.75,
+        "right": 0.75,
+        "top": 1.0,
+        "bottom": 1.0,
+        "header": 0.5,
+        "footer": 0.5
+      },
+      "row_samples": {
+        "title": {
+          "height": 22.5,
+          "styles": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "header": {
+          "height": 20.25,
+          "styles": [
+            2,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "first": {
+          "height": 18.75,
+          "styles": [
+            4,
+            5,
+            6,
+            5,
+            7,
+            7,
+            7,
+            7,
+            8,
+            8
+          ]
+        },
+        "middle": {
+          "height": 18.75,
+          "styles": [
+            4,
+            9,
+            9,
+            9,
+            7,
+            7,
+            7,
+            7,
+            8,
+            8
+          ]
+        },
+        "last": {
+          "height": 18.75,
+          "styles": [
+            4,
+            10,
+            10,
+            10,
+            7,
+            7,
+            7,
+            7,
+            8,
+            8
+          ]
+        }
+      },
+      "first_block_merges": [
+        "A1:J1",
+        "B3:B22",
+        "C3:C22",
+        "D3:D22"
+      ]
+    },
+    "advisor7": {
+      "source": "F15.1",
+      "sheet": "指导老师查询",
+      "headers": [
+        "序号",
+        "指导老师",
+        "学生姓名",
+        "学号",
+        "专业班级",
+        "是否通过",
+        "备注"
+      ]
+    },
+    "advisor8": {
+      "source": "F16.1",
+      "sheet": "指导老师查询",
+      "headers": [
+        "指导老师",
+        "学生姓名",
+        "学号",
+        "专业班级",
+        "答辩组别",
+        "答辩教室",
+        "是否通过",
+        "备注"
+      ]
+    },
+    "student8": {
+      "source": "F18.1",
+      "sheet": "学生（含结果8列）",
+      "headers": [
+        "学号",
+        "姓名",
+        "专业班级",
+        "指导老师",
+        "答辩组别",
+        "答辩教室",
+        "是否通过",
+        "备注"
+      ]
+    },
+    "defense_full": {
+      "source": "F20.1",
+      "sheet": "分组表-全",
+      "headers": [
+        "序号",
+        "答辩教师",
+        "答辩教室",
+        "答辩秘书",
+        "学生姓名",
+        "学号",
+        "专业班级",
+        "答辩分数",
+        "备注"
+      ],
+      "widths": [
+        7.625,
+        14.625,
+        14.625,
+        14.625,
+        14.625,
+        14.625,
+        48.625,
+        12.625,
+        6.625
+      ],
+      "orientation": null,
+      "paper": null,
+      "margin_inches": {
+        "left": 0.75,
+        "right": 0.75,
+        "top": 1.0,
+        "bottom": 1.0,
+        "header": 0.5,
+        "footer": 0.5
+      },
+      "row_samples": {
+        "title": {
+          "height": 22.5,
+          "styles": [
+            12,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            14
+          ]
+        },
+        "header": {
+          "height": 20.25,
+          "styles": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "first": {
+          "height": 18.75,
+          "styles": [
+            7,
+            6,
+            6,
+            15,
+            5,
+            5,
+            5,
+            16,
+            16
+          ]
+        },
+        "middle": {
+          "height": 18.75,
+          "styles": [
+            7,
+            9,
+            9,
+            9,
+            5,
+            5,
+            5,
+            16,
+            16
+          ]
+        },
+        "last": {
+          "height": 18.75,
+          "styles": [
+            17,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            16,
+            16
+          ]
+        }
+      },
+      "first_block_merges": [
+        "A1:I1",
+        "B3:B27",
+        "C3:C27",
+        "D3:D27"
+      ]
+    },
+    "defense_sign": {
+      "source": "F20.2",
+      "sheet": "签到表",
+      "headers": [
+        "序号",
+        "答辩教师",
+        "答辩教室",
+        "答辩秘书",
+        "指导老师",
+        "学生姓名",
+        "学号",
+        "专业班级",
+        "签到",
+        "备注"
+      ],
+      "widths": [
+        7.625,
+        14.625,
+        14.625,
+        14.625,
+        14.625,
+        14.625,
+        14.625,
+        48.625,
+        12.625,
+        6.625
+      ],
+      "orientation": null,
+      "paper": null,
+      "margin_inches": {
+        "left": 0.75,
+        "right": 0.75,
+        "top": 1.0,
+        "bottom": 1.0,
+        "header": 0.5,
+        "footer": 0.5
+      },
+      "row_samples": {
+        "title": {
+          "height": 22.5,
+          "styles": [
+            12,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            14
+          ]
+        },
+        "header": {
+          "height": 20.25,
+          "styles": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "first": {
+          "height": 18.75,
+          "styles": [
+            7,
+            6,
+            6,
+            15,
+            5,
+            5,
+            5,
+            5,
+            16,
+            16
+          ]
+        },
+        "middle": {
+          "height": 18.75,
+          "styles": [
+            7,
+            9,
+            9,
+            9,
+            5,
+            5,
+            5,
+            5,
+            16,
+            16
+          ]
+        },
+        "last": {
+          "height": 18.75,
+          "styles": [
+            17,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5,
+            16,
+            16
+          ]
+        }
+      },
+      "first_block_merges": [
+        "A1:J1",
+        "B3:B27",
+        "C3:C27",
+        "D3:D27"
+      ]
+    },
+    "defense_panel": {
+      "source": "F20.3",
+      "sheet": "分组表-教师版",
+      "headers": [
+        "序号",
+        "答辩教师",
+        "答辩教室",
+        "答辩秘书",
+        "指导老师",
+        "学生姓名",
+        "学号",
+        "专业班级",
+        "答辩分数",
+        "备注"
+      ],
+      "widths": [
+        7.625,
+        14.625,
+        14.625,
+        14.625,
+        14.625,
+        14.625,
+        14.625,
+        48.625,
+        12.625,
+        6.625
+      ],
+      "orientation": null,
+      "paper": null,
+      "margin_inches": {
+        "left": 0.75,
+        "right": 0.75,
+        "top": 1.0,
+        "bottom": 1.0,
+        "header": 0.5,
+        "footer": 0.5
+      },
+      "row_samples": {
+        "title": {
+          "height": 22.5,
+          "styles": [
+            12,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            14
+          ]
+        },
+        "header": {
+          "height": 20.25,
+          "styles": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "first": {
+          "height": 18.75,
+          "styles": [
+            7,
+            6,
+            6,
+            15,
+            5,
+            5,
+            5,
+            5,
+            16,
+            16
+          ]
+        },
+        "middle": {
+          "height": 18.75,
+          "styles": [
+            7,
+            9,
+            9,
+            9,
+            5,
+            5,
+            5,
+            5,
+            16,
+            16
+          ]
+        },
+        "last": {
+          "height": 18.75,
+          "styles": [
+            17,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5,
+            16,
+            16
+          ]
+        }
+      },
+      "first_block_merges": [
+        "A1:J1",
+        "B3:B27",
+        "C3:C27",
+        "D3:D27"
+      ]
+    },
+    "defense_student": {
+      "source": "F20.4",
+      "sheet": "分组表-学生版",
+      "headers": [
+        "序号",
+        "答辩教师",
+        "答辩教室",
+        "答辩秘书",
+        "指导老师",
+        "学生姓名",
+        "学号",
+        "专业班级",
+        "答辩分数",
+        "备注"
+      ],
+      "widths": [
+        7.625,
+        14.625,
+        14.625,
+        14.625,
+        14.625,
+        14.625,
+        14.625,
+        48.625,
+        12.625,
+        6.625
+      ],
+      "orientation": null,
+      "paper": null,
+      "margin_inches": {
+        "left": 0.75,
+        "right": 0.75,
+        "top": 1.0,
+        "bottom": 1.0,
+        "header": 0.5,
+        "footer": 0.5
+      },
+      "row_samples": {
+        "title": {
+          "height": 22.5,
+          "styles": [
+            12,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            14
+          ]
+        },
+        "header": {
+          "height": 20.25,
+          "styles": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "first": {
+          "height": 18.75,
+          "styles": [
+            7,
+            6,
+            6,
+            15,
+            5,
+            5,
+            5,
+            5,
+            16,
+            16
+          ]
+        },
+        "middle": {
+          "height": 18.75,
+          "styles": [
+            7,
+            9,
+            9,
+            9,
+            5,
+            5,
+            5,
+            5,
+            16,
+            16
+          ]
+        },
+        "last": {
+          "height": 18.75,
+          "styles": [
+            17,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5,
+            16,
+            16
+          ]
+        }
+      },
+      "first_block_merges": [
+        "A1:J1",
+        "B3:B27",
+        "C3:C27",
+        "D3:D27"
+      ]
+    },
+    "opinion_second": {
+      "source": "F21.1",
+      "sheet": "分组表最终版",
+      "headers": [
+        "序号",
+        "答辩教师",
+        "答辩教室",
+        "答辩秘书",
+        "指导老师",
+        "学生姓名",
+        "学号",
+        "专业班级",
+        "是否通过",
+        "备注"
+      ],
+      "widths": [
+        7.625,
+        14.625,
+        14.625,
+        14.625,
+        14.625,
+        14.625,
+        14.625,
+        50.625,
+        22.082,
+        21.4727
+      ],
+      "orientation": null,
+      "paper": null,
+      "margin_inches": {
+        "left": 0.75,
+        "right": 0.75,
+        "top": 1.0,
+        "bottom": 1.0,
+        "header": 0.5,
+        "footer": 0.5
+      },
+      "row_samples": {
+        "title": {
+          "height": 22.5,
+          "styles": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "header": {
+          "height": 20.25,
+          "styles": [
+            2,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "first": {
+          "height": 18.75,
+          "styles": [
+            4,
+            6,
+            6,
+            6,
+            7,
+            7,
+            7,
+            7,
+            8,
+            8
+          ]
+        },
+        "middle": {
+          "height": 18.75,
+          "styles": [
+            4,
+            9,
+            9,
+            9,
+            7,
+            7,
+            7,
+            7,
+            8,
+            8
+          ]
+        },
+        "last": {
+          "height": 18.75,
+          "styles": [
+            4,
+            10,
+            10,
+            10,
+            7,
+            7,
+            7,
+            7,
+            8,
+            8
+          ]
+        }
+      },
+      "first_block_merges": [
+        "A1:J1",
+        "B3:B22",
+        "C3:C22",
+        "D3:D22"
+      ]
+    },
+    "legacy_sign7": {
+      "source": "F24.1",
+      "sheet": "评分表",
+      "headers": [
+        "序号",
+        "答辩教师",
+        "答辩教室",
+        "学生姓名",
+        "学生学号",
+        "专业班级",
+        "签到"
+      ],
+      "widths": [
+        8.0,
+        14.6154,
+        14.6154,
+        13.2692,
+        14.6154,
+        56.5385,
+        7.2308
+      ],
+      "orientation": "landscape",
+      "paper": 9,
+      "margin_inches": {
+        "left": 0.75,
+        "right": 0.75,
+        "top": 1.0,
+        "bottom": 1.0,
+        "header": 0.5,
+        "footer": 0.5
+      },
+      "row_samples": {
+        "title": {
+          "height": 26.0,
+          "styles": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "header": {
+          "height": 24.0,
+          "styles": [
+            2,
+            2,
+            2,
+            3,
+            3,
+            2,
+            15
+          ]
+        },
+        "first": {
+          "height": 20.4,
+          "styles": [
+            7,
+            6,
+            7,
+            7,
+            7,
+            7,
+            7
+          ]
+        },
+        "middle": {
+          "height": 20.4,
+          "styles": [
+            7,
+            9,
+            9,
+            7,
+            7,
+            7,
+            7
+          ]
+        },
+        "last": {
+          "height": 20.4,
+          "styles": [
+            7,
+            10,
+            10,
+            7,
+            7,
+            7,
+            8
+          ]
+        }
+      },
+      "first_block_merges": [
+        "A1:G1",
+        "B3:B24",
+        "C3:C24"
+      ]
+    },
+    "legacy_assistant9": {
+      "source": "F24.2",
+      "sheet": "分组表",
+      "headers": [
+        "序号",
+        "答辩教师",
+        "答辩教室",
+        "答辩助理",
+        "教师姓名",
+        "学生姓名",
+        "学生学号",
+        "专业班级",
+        "签到"
+      ],
+      "widths": [
+        8.0,
+        14.6154,
+        14.6154,
+        14.6154,
+        14.6154,
+        13.2692,
+        14.6154,
+        56.5385,
+        7.2308
+      ],
+      "orientation": "landscape",
+      "paper": 9,
+      "margin_inches": {
+        "left": 0.314583333333333,
+        "right": 0.196527777777778,
+        "top": 1.0,
+        "bottom": 1.0,
+        "header": 0.5,
+        "footer": 0.5
+      },
+      "row_samples": {
+        "title": {
+          "height": 26.0,
+          "styles": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "header": {
+          "height": 24.0,
+          "styles": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            3,
+            3,
+            2,
+            15
+          ]
+        },
+        "first": {
+          "height": 20.4,
+          "styles": [
+            7,
+            6,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7
+          ]
+        },
+        "middle": {
+          "height": 20.4,
+          "styles": [
+            7,
+            9,
+            9,
+            9,
+            7,
+            7,
+            7,
+            7,
+            7
+          ]
+        },
+        "last": {
+          "height": 20.4,
+          "styles": [
+            7,
+            10,
+            10,
+            10,
+            7,
+            7,
+            7,
+            7,
+            8
+          ]
+        }
+      },
+      "first_block_merges": [
+        "A1:I1",
+        "B3:B24",
+        "C3:C24",
+        "D3:D24"
+      ]
+    },
+    "selection": {
+      "source": "F26.1",
+      "sheet": "确认导师学生名单",
+      "headers": [
+        "序号",
+        "学生姓名",
+        "学号",
+        "专业班级",
+        "确定导师姓名"
+      ],
+      "widths": [
+        8.875,
+        11.875,
+        11.5,
+        39.0,
+        17.375
+      ],
+      "orientation": "landscape",
+      "paper": 9,
+      "margin_inches": {
+        "left": 0.75,
+        "right": 0.75,
+        "top": 1.0,
+        "bottom": 1.0,
+        "header": 0.5,
+        "footer": 0.5
+      },
+      "row_samples": {
+        "title": {
+          "height": 32.0,
+          "styles": [
+            0,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "header": {
+          "height": 27.0,
+          "styles": [
+            15,
+            15,
+            15,
+            15,
+            15
+          ]
+        },
+        "first": {
+          "height": 16.0,
+          "styles": [
+            4,
+            4,
+            4,
+            18,
+            4
+          ]
+        },
+        "middle": {
+          "height": 16.0,
+          "styles": [
+            4,
+            4,
+            4,
+            18,
+            4
+          ]
+        },
+        "last": {
+          "height": 16.0,
+          "styles": [
+            4,
+            4,
+            4,
+            18,
+            4
+          ]
+        }
+      },
+      "first_block_merges": [
+        "A1:E1"
+      ]
+    }
+  }
+}

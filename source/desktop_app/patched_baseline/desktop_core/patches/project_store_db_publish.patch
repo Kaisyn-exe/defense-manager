@@ -1,0 +1,74 @@
+--- a/project_store/db.py
++++ b/project_store/db.py
+@@ -6,6 +6,7 @@
+ from dataclasses import dataclass
+ import os
+ from pathlib import Path
++import shutil
+ import sqlite3
+ import tempfile
+ import threading
+@@ -16,6 +17,7 @@
+     CorruptedDatabaseError,
+     PathExistsError,
+     ProjectNotFoundError,
++    ProjectStoreError,
+     UnsupportedDatabaseError,
+ )
+ 
+@@ -298,6 +300,42 @@
+     return Path(raw_tmp)
+ 
+ 
++_COPY_CHUNK_SIZE = 1024 * 1024
++
++
++def _copy_exclusive_atomic(tmp_path: Path, target_path: Path) -> None:
++    """在不支持硬链接的文件系统上使用内核原子 O_CREAT|O_EXCL 创建目标并流式拷贝。"""
++    flags = os.O_WRONLY | os.O_CREAT | os.O_EXCL | getattr(os, "O_BINARY", 0)
++    try:
++        dst_fd = os.open(str(target_path), flags, 0o600)
++    except FileExistsError as exc:
++        raise PathExistsError(f"目标文件已存在，拒绝覆盖：{target_path}") from exc
++    except OSError as exc:
++        raise ProjectStoreError(
++            f"当前文件系统不支持原子防覆盖发布，为保护已有文件已中止写入：{target_path}（{exc}）"
++        ) from exc
++
++    created_by_us = True
++    try:
++        with os.fdopen(dst_fd, "wb") as dst_fh, tmp_path.open("rb") as src_fh:
++            shutil.copyfileobj(src_fh, dst_fh, length=_COPY_CHUNK_SIZE)
++            dst_fh.flush()
++            os.fsync(dst_fh.fileno())
++        created_by_us = False
++    except Exception:
++        if created_by_us:
++            try:
++                target_path.unlink(missing_ok=True)
++            except OSError:
++                pass
++        raise
++
++    try:
++        tmp_path.unlink(missing_ok=True)
++    except OSError:
++        pass
++
++
+ def publish_temp_file_exclusive(tmp_path: Path, target_path: Path) -> None:
+     """将临时文件独占发布到目标路径，目标已存在时严格拒绝覆盖并清理临时文件。"""
+     if target_path.exists():
+@@ -308,10 +346,8 @@
+     except FileExistsError as exc:
+         raise PathExistsError(f"目标文件已存在，拒绝覆盖：{target_path}") from exc
+     except OSError:
+-        # 少数不支持硬链接的文件系统降级路径：再次检查不存在后原子替换
+-        if target_path.exists():
+-            raise PathExistsError(f"目标文件已存在，拒绝覆盖：{target_path}")
+-        os.replace(tmp_path, target_path)
++        # 严禁降级为“exists() 后 os.replace()”的竞态路径，改用内核原子 O_CREAT|O_EXCL 独占创建
++        _copy_exclusive_atomic(tmp_path, target_path)
+     else:
+         try:
+             tmp_path.unlink(missing_ok=True)

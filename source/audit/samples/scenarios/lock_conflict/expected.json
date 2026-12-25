@@ -1,0 +1,8 @@
+{
+ "status": "infeasible",
+ "assignments": {},
+ "moved": [],
+ "issues": [
+  "学生 00001 锁定在组 G02，但其指导教师 T005 是该组评委（锁定与回避冲突）"
+ ]
+}

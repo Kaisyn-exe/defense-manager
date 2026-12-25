@@ -1,0 +1,95 @@
+{
+  "app_name": "答辩助手",
+  "app_en_name": "DefenseManager",
+  "bundle_id": "cn.edu.cque.econ.defense-manager",
+  "version": "0.10.4",
+  "default_build_id": "0.10.4-internal.1",
+  "channel": "local-internal-test-only",
+  "source_app_package": "desktop_app_11_header",
+  "patched_baseline_source": "desktop_app/patched_baseline",
+  "official_icons": {
+    "macos_icns": "assets/defense-assistant/AppIcon.icns",
+    "windows_ico": "assets/defense-assistant/AppIcon.ico",
+    "reference_png": "assets/defense-assistant/AppIcon.png"
+  },
+  "business_modules": [
+    "desktop_app_11_header",
+    "desktop_core (patched_baseline)",
+    "project_store (patched_baseline)",
+    "engine",
+    "audit",
+    "project_history"
+  ],
+  "readonly_resources": [
+    {
+      "source": "desktop_app_11_header/web",
+      "target": "desktop_app_11_header/web",
+      "required": true,
+      "description": "E 方案离线前端界面资源（index.html, app.js, styles.css, tokens.css）"
+    },
+    {
+      "source": "docs/round-06/layouts.json",
+      "target": "resources/layouts.json",
+      "required": true,
+      "description": "学院历年 Excel 模板版式规范（动态读取全部模板定义）"
+    },
+    {
+      "source": "docs/round-05/manual-12-college.defense",
+      "target": "resources/demos/manual-12-college.defense",
+      "required": false,
+      "description": "经批准的 12 人虚构演示项目（启动演示时始终复制至独立临时目录）"
+    },
+    {
+      "source": "docs/ui-e/demo-519.defense",
+      "target": "resources/demos/demo-519.defense",
+      "required": false,
+      "description": "经批准的旧版只读兼容虚构演示项目（启动演示时始终复制至独立临时目录）"
+    },
+    {
+      "source": "desktop_app_11_header/教师一页式操作说明.md",
+      "target": "resources/教师一页式操作说明.md",
+      "required": false,
+      "description": "离线教师一页式操作说明"
+    }
+  ],
+  "explicitly_excluded": [
+    "docs/ (整目录禁止打入)",
+    "**/tests/**",
+    "**/test_*.py",
+    "**/__pycache__/**",
+    "**/review/**",
+    "**/sample_handover/**",
+    "**/capture_*.py",
+    "**/benchmark_results.json",
+    "desktop_app/ 与 desktop_app_4b..10/ (历史轮次副本)",
+    "真实师生名单、导出样例与本地缓存"
+  ],
+  "platforms": {
+    "macos_arm64": {
+      "target": "Apple Silicon Mac (arm64)",
+      "gui_backend": "WKWebView (Cocoa / PyObjC)",
+      "requirements": "packaging/round11_header/requirements-macos.txt",
+      "build_script": "packaging/round11_header/build_macos.py",
+      "artifacts": [
+        "packaging/round11_header/dist/macos/答辩助手.app",
+        "packaging/round11_header/dist/macos/答辩助手-<build_id>-arm64.zip",
+        "packaging/round11_header/dist/macos/答辩助手-<build_id>-arm64.dmg"
+      ]
+    },
+    "windows_x64": {
+      "target": "Windows 11 x64 / Windows 10 22H2 x64 (标准用户)",
+      "gui_backend": "WebView2 (edgechromium，优先随包 Fixed Version 离线运行组件)",
+      "requirements": "packaging/round11_header/requirements-windows.txt",
+      "build_tools": "packaging/round11_header/requirements-build.txt",
+      "build_script": "packaging/round11_header/build_windows.py",
+      "pyinstaller_spec": "packaging/round11_header/defense_manager_win.spec",
+      "inno_setup_script": "packaging/round11_header/installer_windows.iss",
+      "verifier_script": "packaging/round11_header/verify_windows_install.py",
+      "artifacts": [
+        "packaging/round11_header/dist/windows/答辩助手-便携目录版-<build_id>-win64/",
+        "packaging/round11_header/dist/windows/答辩助手-便携目录版-<build_id>-win64.zip",
+        "packaging/round11_header/dist/windows/答辩助手-内部测试安装程序-<build_id>-win64.exe"
+      ]
+    }
+  }
+}

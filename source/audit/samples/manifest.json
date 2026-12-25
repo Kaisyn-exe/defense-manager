@@ -1,0 +1,788 @@
+{
+ "seed": 20261221,
+ "note": "完全虚构数据，仅供审计自测；路径相对本文件所在目录",
+ "cases": [
+  {
+   "case": "s321_g15_reference",
+   "input": "s321_g15/input.json",
+   "result": "s321_g15/expected.json",
+   "expected_exit": 0,
+   "args": [],
+   "description": "321 人 15 组虚构样例，参考结果应通过且最优"
+  },
+  {
+   "case": "s372_g15_reference",
+   "input": "s372_g15/input.json",
+   "result": "s372_g15/expected.json",
+   "expected_exit": 0,
+   "args": [],
+   "description": "372 人 15 组虚构样例，参考结果应通过且最优"
+  },
+  {
+   "case": "s519_g15_reference",
+   "input": "s519_g15/input.json",
+   "result": "s519_g15/expected.json",
+   "expected_exit": 0,
+   "args": [],
+   "description": "519 人 15 组虚构样例，参考结果应通过且最优"
+  },
+  {
+   "case": "s58_g3_reference",
+   "input": "s58_g3/input.json",
+   "result": "s58_g3/expected.json",
+   "expected_exit": 0,
+   "args": [],
+   "description": "58 人 3 组虚构样例，参考结果应通过且最优"
+  },
+  {
+   "case": "swap_teacher_reference",
+   "input": "scenarios/swap_teacher/input.json",
+   "result": "scenarios/swap_teacher/expected.json",
+   "expected_exit": 0,
+   "args": [],
+   "description": "对调 T001/T004 后局部修复，参考变动 19 人"
+  },
+  {
+   "case": "swap_missing_student",
+   "input": "scenarios/swap_teacher/input.json",
+   "result": "tampered/swap_missing_student.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "删去学生 00001，应报遗漏"
+  },
+  {
+   "case": "swap_extra_student",
+   "input": "scenarios/swap_teacher/input.json",
+   "result": "tampered/swap_extra_student.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "加入名单外学号 99999"
+  },
+  {
+   "case": "swap_unknown_group",
+   "input": "scenarios/swap_teacher/input.json",
+   "result": "tampered/swap_unknown_group.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "分到不存在的组 G99"
+  },
+  {
+   "case": "swap_group_not_string",
+   "input": "scenarios/swap_teacher/input.json",
+   "result": "tampered/swap_group_not_string.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "组号写成数字"
+  },
+  {
+   "case": "swap_leading_zero_lost",
+   "input": "scenarios/swap_teacher/input.json",
+   "result": "tampered/swap_leading_zero_lost.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "学号 00001 丢失前导零"
+  },
+  {
+   "case": "swap_advisor_conflict",
+   "input": "scenarios/swap_teacher/input.json",
+   "result": "tampered/swap_advisor_conflict.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "把学生 00001 放进其指导教师 T005 所在组 G02"
+  },
+  {
+   "case": "swap_lock_violated",
+   "input": "scenarios/swap_teacher/input.json",
+   "result": "tampered/swap_lock_violated.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "把锁定在 G09 的学生 00009 移到 G01"
+  },
+  {
+   "case": "swap_capacity_exceeded",
+   "input": "scenarios/swap_teacher/input.json",
+   "result": "tampered/swap_capacity_exceeded.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "组 G01 塞入 36 人，超过容量"
+  },
+  {
+   "case": "swap_moved_extra",
+   "input": "scenarios/swap_teacher/input.json",
+   "result": "tampered/swap_moved_extra.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "moved 列出没有旧安排/没有变组的学生"
+  },
+  {
+   "case": "swap_fake_infeasible",
+   "input": "scenarios/swap_teacher/input.json",
+   "result": "tampered/swap_fake_infeasible.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "可解输入却声称无解"
+  },
+  {
+   "case": "swap_fake_invalid",
+   "input": "scenarios/swap_teacher/input.json",
+   "result": "tampered/swap_fake_invalid.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "输入无错却声称 invalid"
+  },
+  {
+   "case": "swap_fail_with_assignments",
+   "input": "scenarios/swap_teacher/input.json",
+   "result": "tampered/swap_fail_with_assignments.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "失败状态却仍带 assignments"
+  },
+  {
+   "case": "swap_fail_no_issues",
+   "input": "scenarios/swap_teacher/input.json",
+   "result": "tampered/swap_fail_no_issues.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "unknown 但没有给出原因"
+  },
+  {
+   "case": "swap_honest_unknown",
+   "input": "scenarios/swap_teacher/input.json",
+   "result": "tampered/swap_honest_unknown.json",
+   "expected_exit": 3,
+   "args": [],
+   "description": "如实报告 unknown：不是有效排组，退出码 3"
+  },
+  {
+   "case": "swap_bad_status",
+   "input": "scenarios/swap_teacher/input.json",
+   "result": "tampered/swap_bad_status.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "status 大小写错误"
+  },
+  {
+   "case": "swap_duplicate_key",
+   "input": "scenarios/swap_teacher/input.json",
+   "result": "tampered/swap_duplicate_key.json",
+   "expected_exit": 2,
+   "args": [],
+   "description": "结果 JSON 中学号 00001 出现两次，读取时必须拒绝"
+  },
+  {
+   "case": "swap_moved_missing",
+   "input": "scenarios/swap_teacher/input.json",
+   "result": "tampered/swap_moved_missing.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "moved 漏掉一名变组学生"
+  },
+  {
+   "case": "swap_moved_dup",
+   "input": "scenarios/swap_teacher/input.json",
+   "result": "tampered/swap_moved_dup.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "moved 学号重复"
+  },
+  {
+   "case": "swap_stale_previous",
+   "input": "scenarios/swap_teacher/input.json",
+   "result": "tampered/swap_stale_previous.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "调换后照搬旧安排，应定位到回避冲突学生"
+  },
+  {
+   "case": "swap_full_reshuffle",
+   "input": "scenarios/swap_teacher/input.json",
+   "result": "tampered/swap_full_reshuffle.json",
+   "expected_exit": 0,
+   "args": [],
+   "description": "不看旧安排整体重排：合法但变动非最少，默认警告"
+  },
+  {
+   "case": "swap_full_reshuffle_strict",
+   "input": "scenarios/swap_teacher/input.json",
+   "result": "tampered/swap_full_reshuffle.json",
+   "expected_exit": 1,
+   "args": [
+    "--require-optimal"
+   ],
+   "description": "同上，加 --require-optimal 判错"
+  },
+  {
+   "case": "external_replace_reference",
+   "input": "scenarios/external_replace/input.json",
+   "result": "scenarios/external_replace/expected.json",
+   "expected_exit": 0,
+   "args": [],
+   "description": "场外教师 W01 进入 G03，参考变动 4 人"
+  },
+  {
+   "case": "s58_missing_student",
+   "input": "s58_g3/input.json",
+   "result": "tampered/s58_missing_student.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "删去学生 00001，应报遗漏"
+  },
+  {
+   "case": "s58_extra_student",
+   "input": "s58_g3/input.json",
+   "result": "tampered/s58_extra_student.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "加入名单外学号 99999"
+  },
+  {
+   "case": "s58_unknown_group",
+   "input": "s58_g3/input.json",
+   "result": "tampered/s58_unknown_group.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "分到不存在的组 G99"
+  },
+  {
+   "case": "s58_group_not_string",
+   "input": "s58_g3/input.json",
+   "result": "tampered/s58_group_not_string.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "组号写成数字"
+  },
+  {
+   "case": "s58_leading_zero_lost",
+   "input": "s58_g3/input.json",
+   "result": "tampered/s58_leading_zero_lost.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "学号 00001 丢失前导零"
+  },
+  {
+   "case": "s58_advisor_conflict",
+   "input": "s58_g3/input.json",
+   "result": "tampered/s58_advisor_conflict.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "把学生 00001 放进其指导教师 T005 所在组 G02"
+  },
+  {
+   "case": "s58_lock_violated",
+   "input": "s58_g3/input.json",
+   "result": "tampered/s58_lock_violated.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "把锁定在 G03 的学生 00048 移到 G01"
+  },
+  {
+   "case": "s58_capacity_exceeded",
+   "input": "s58_g3/input.json",
+   "result": "tampered/s58_capacity_exceeded.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "组 G01 塞入 22 人，超过容量"
+  },
+  {
+   "case": "s58_moved_extra",
+   "input": "s58_g3/input.json",
+   "result": "tampered/s58_moved_extra.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "moved 列出没有旧安排/没有变组的学生"
+  },
+  {
+   "case": "s58_fake_infeasible",
+   "input": "s58_g3/input.json",
+   "result": "tampered/s58_fake_infeasible.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "可解输入却声称无解"
+  },
+  {
+   "case": "s58_fake_invalid",
+   "input": "s58_g3/input.json",
+   "result": "tampered/s58_fake_invalid.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "输入无错却声称 invalid"
+  },
+  {
+   "case": "s58_fail_with_assignments",
+   "input": "s58_g3/input.json",
+   "result": "tampered/s58_fail_with_assignments.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "失败状态却仍带 assignments"
+  },
+  {
+   "case": "s58_fail_no_issues",
+   "input": "s58_g3/input.json",
+   "result": "tampered/s58_fail_no_issues.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "unknown 但没有给出原因"
+  },
+  {
+   "case": "s58_honest_unknown",
+   "input": "s58_g3/input.json",
+   "result": "tampered/s58_honest_unknown.json",
+   "expected_exit": 3,
+   "args": [],
+   "description": "如实报告 unknown：不是有效排组，退出码 3"
+  },
+  {
+   "case": "s58_bad_status",
+   "input": "s58_g3/input.json",
+   "result": "tampered/s58_bad_status.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "status 大小写错误"
+  },
+  {
+   "case": "s58_duplicate_key",
+   "input": "s58_g3/input.json",
+   "result": "tampered/s58_duplicate_key.json",
+   "expected_exit": 2,
+   "args": [],
+   "description": "结果 JSON 中学号 00001 出现两次，读取时必须拒绝"
+  },
+  {
+   "case": "s58_suboptimal",
+   "input": "s58_g3/input.json",
+   "result": "tampered/s58_suboptimal.json",
+   "expected_exit": 0,
+   "args": [],
+   "description": "合法但不均衡：默认警告、退出码 0"
+  },
+  {
+   "case": "s58_suboptimal_strict",
+   "input": "s58_g3/input.json",
+   "result": "tampered/s58_suboptimal.json",
+   "expected_exit": 1,
+   "args": [
+    "--require-optimal"
+   ],
+   "description": "同上，加 --require-optimal 时判为错误"
+  },
+  {
+   "case": "s321_missing_student",
+   "input": "s321_g15/input.json",
+   "result": "tampered/s321_missing_student.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "删去学生 00001，应报遗漏"
+  },
+  {
+   "case": "s321_extra_student",
+   "input": "s321_g15/input.json",
+   "result": "tampered/s321_extra_student.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "加入名单外学号 99999"
+  },
+  {
+   "case": "s321_unknown_group",
+   "input": "s321_g15/input.json",
+   "result": "tampered/s321_unknown_group.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "分到不存在的组 G99"
+  },
+  {
+   "case": "s321_group_not_string",
+   "input": "s321_g15/input.json",
+   "result": "tampered/s321_group_not_string.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "组号写成数字"
+  },
+  {
+   "case": "s321_leading_zero_lost",
+   "input": "s321_g15/input.json",
+   "result": "tampered/s321_leading_zero_lost.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "学号 00001 丢失前导零"
+  },
+  {
+   "case": "s321_advisor_conflict",
+   "input": "s321_g15/input.json",
+   "result": "tampered/s321_advisor_conflict.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "把学生 00001 放进其指导教师 T036 所在组 G12"
+  },
+  {
+   "case": "s321_lock_violated",
+   "input": "s321_g15/input.json",
+   "result": "tampered/s321_lock_violated.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "把锁定在 G03 的学生 00093 移到 G01"
+  },
+  {
+   "case": "s321_capacity_exceeded",
+   "input": "s321_g15/input.json",
+   "result": "tampered/s321_capacity_exceeded.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "组 G01 塞入 24 人，超过容量"
+  },
+  {
+   "case": "s321_moved_extra",
+   "input": "s321_g15/input.json",
+   "result": "tampered/s321_moved_extra.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "moved 列出没有旧安排/没有变组的学生"
+  },
+  {
+   "case": "s321_fake_infeasible",
+   "input": "s321_g15/input.json",
+   "result": "tampered/s321_fake_infeasible.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "可解输入却声称无解"
+  },
+  {
+   "case": "s321_fake_invalid",
+   "input": "s321_g15/input.json",
+   "result": "tampered/s321_fake_invalid.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "输入无错却声称 invalid"
+  },
+  {
+   "case": "s321_fail_with_assignments",
+   "input": "s321_g15/input.json",
+   "result": "tampered/s321_fail_with_assignments.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "失败状态却仍带 assignments"
+  },
+  {
+   "case": "s321_fail_no_issues",
+   "input": "s321_g15/input.json",
+   "result": "tampered/s321_fail_no_issues.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "unknown 但没有给出原因"
+  },
+  {
+   "case": "s321_honest_unknown",
+   "input": "s321_g15/input.json",
+   "result": "tampered/s321_honest_unknown.json",
+   "expected_exit": 3,
+   "args": [],
+   "description": "如实报告 unknown：不是有效排组，退出码 3"
+  },
+  {
+   "case": "s321_bad_status",
+   "input": "s321_g15/input.json",
+   "result": "tampered/s321_bad_status.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "status 大小写错误"
+  },
+  {
+   "case": "s321_duplicate_key",
+   "input": "s321_g15/input.json",
+   "result": "tampered/s321_duplicate_key.json",
+   "expected_exit": 2,
+   "args": [],
+   "description": "结果 JSON 中学号 00001 出现两次，读取时必须拒绝"
+  },
+  {
+   "case": "s321_suboptimal",
+   "input": "s321_g15/input.json",
+   "result": "tampered/s321_suboptimal.json",
+   "expected_exit": 0,
+   "args": [],
+   "description": "合法但不均衡：默认警告、退出码 0"
+  },
+  {
+   "case": "s321_suboptimal_strict",
+   "input": "s321_g15/input.json",
+   "result": "tampered/s321_suboptimal.json",
+   "expected_exit": 1,
+   "args": [
+    "--require-optimal"
+   ],
+   "description": "同上，加 --require-optimal 时判为错误"
+  },
+  {
+   "case": "lock_conflict_infeasible",
+   "input": "scenarios/lock_conflict/input.json",
+   "result": "scenarios/lock_conflict/expected.json",
+   "expected_exit": 3,
+   "args": [],
+   "description": "学生 00001 锁定在其指导教师所在组，如实报告 infeasible"
+  },
+  {
+   "case": "lock_conflict_invalid",
+   "input": "scenarios/lock_conflict/input.json",
+   "result": "scenarios/lock_conflict/as_invalid.json",
+   "expected_exit": 3,
+   "args": [],
+   "description": "同一冲突报 invalid 也可接受"
+  },
+  {
+   "case": "lock_conflict_fake_ok",
+   "input": "scenarios/lock_conflict/input.json",
+   "result": "scenarios/lock_conflict/fake_ok.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "锁定与回避冲突却给出 ok"
+  },
+  {
+   "case": "lock_conflict_silent_relax",
+   "input": "scenarios/lock_conflict/input.json",
+   "result": "scenarios/lock_conflict/silent_relax.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "静默解除锁定给出 ok"
+  },
+  {
+   "case": "lock_overflow_infeasible",
+   "input": "scenarios/lock_overflow/input.json",
+   "result": "scenarios/lock_overflow/expected.json",
+   "expected_exit": 3,
+   "args": [],
+   "description": "锁定到 G01 的人数超过容量"
+  },
+  {
+   "case": "hall_infeasible",
+   "input": "scenarios/hall_infeasible/input.json",
+   "result": "scenarios/hall_infeasible/expected.json",
+   "expected_exit": 3,
+   "args": [],
+   "description": "7 名 T01 学生只能去 G2/G3（共 6 个位置），无解"
+  },
+  {
+   "case": "unbalanced_only_reference",
+   "input": "scenarios/unbalanced_only/input.json",
+   "result": "scenarios/unbalanced_only/expected.json",
+   "expected_exit": 0,
+   "args": [],
+   "description": "只能非均衡才有解，最优极差 3"
+  },
+  {
+   "case": "unbalanced_only_fake_infeasible",
+   "input": "scenarios/unbalanced_only/input.json",
+   "result": "scenarios/unbalanced_only/fake_infeasible.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "不能因为无法均衡就宣称无解"
+  },
+  {
+   "case": "invalid_dup_student_reported",
+   "input": "invalid_input/dup_student.json",
+   "result": "invalid_input/dup_student.result_invalid.json",
+   "expected_exit": 3,
+   "args": [],
+   "description": "错误输入 dup_student，结果如实报 invalid"
+  },
+  {
+   "case": "invalid_dup_student_fake_ok",
+   "input": "invalid_input/dup_student.json",
+   "result": "s58_g3/expected.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "错误输入 dup_student，结果却给出 ok"
+  },
+  {
+   "case": "invalid_numeric_student_id_reported",
+   "input": "invalid_input/numeric_student_id.json",
+   "result": "invalid_input/numeric_student_id.result_invalid.json",
+   "expected_exit": 3,
+   "args": [],
+   "description": "错误输入 numeric_student_id，结果如实报 invalid"
+  },
+  {
+   "case": "invalid_numeric_student_id_fake_ok",
+   "input": "invalid_input/numeric_student_id.json",
+   "result": "s58_g3/expected.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "错误输入 numeric_student_id，结果却给出 ok"
+  },
+  {
+   "case": "invalid_dup_group_reported",
+   "input": "invalid_input/dup_group.json",
+   "result": "invalid_input/dup_group.result_invalid.json",
+   "expected_exit": 3,
+   "args": [],
+   "description": "错误输入 dup_group，结果如实报 invalid"
+  },
+  {
+   "case": "invalid_dup_group_fake_ok",
+   "input": "invalid_input/dup_group.json",
+   "result": "s58_g3/expected.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "错误输入 dup_group，结果却给出 ok"
+  },
+  {
+   "case": "invalid_dup_room_reported",
+   "input": "invalid_input/dup_room.json",
+   "result": "invalid_input/dup_room.result_invalid.json",
+   "expected_exit": 3,
+   "args": [],
+   "description": "错误输入 dup_room，结果如实报 invalid"
+  },
+  {
+   "case": "invalid_dup_room_fake_ok",
+   "input": "invalid_input/dup_room.json",
+   "result": "s58_g3/expected.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "错误输入 dup_room，结果却给出 ok"
+  },
+  {
+   "case": "invalid_teacher_two_groups_reported",
+   "input": "invalid_input/teacher_two_groups.json",
+   "result": "invalid_input/teacher_two_groups.result_invalid.json",
+   "expected_exit": 3,
+   "args": [],
+   "description": "错误输入 teacher_two_groups，结果如实报 invalid"
+  },
+  {
+   "case": "invalid_teacher_two_groups_fake_ok",
+   "input": "invalid_input/teacher_two_groups.json",
+   "result": "s58_g3/expected.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "错误输入 teacher_two_groups，结果却给出 ok"
+  },
+  {
+   "case": "invalid_empty_teachers_reported",
+   "input": "invalid_input/empty_teachers.json",
+   "result": "invalid_input/empty_teachers.result_invalid.json",
+   "expected_exit": 3,
+   "args": [],
+   "description": "错误输入 empty_teachers，结果如实报 invalid"
+  },
+  {
+   "case": "invalid_empty_teachers_fake_ok",
+   "input": "invalid_input/empty_teachers.json",
+   "result": "s58_g3/expected.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "错误输入 empty_teachers，结果却给出 ok"
+  },
+  {
+   "case": "invalid_capacity_zero_reported",
+   "input": "invalid_input/capacity_zero.json",
+   "result": "invalid_input/capacity_zero.result_invalid.json",
+   "expected_exit": 3,
+   "args": [],
+   "description": "错误输入 capacity_zero，结果如实报 invalid"
+  },
+  {
+   "case": "invalid_capacity_zero_fake_ok",
+   "input": "invalid_input/capacity_zero.json",
+   "result": "s58_g3/expected.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "错误输入 capacity_zero，结果却给出 ok"
+  },
+  {
+   "case": "invalid_capacity_string_reported",
+   "input": "invalid_input/capacity_string.json",
+   "result": "invalid_input/capacity_string.result_invalid.json",
+   "expected_exit": 3,
+   "args": [],
+   "description": "错误输入 capacity_string，结果如实报 invalid"
+  },
+  {
+   "case": "invalid_capacity_string_fake_ok",
+   "input": "invalid_input/capacity_string.json",
+   "result": "s58_g3/expected.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "错误输入 capacity_string，结果却给出 ok"
+  },
+  {
+   "case": "invalid_locked_unknown_reported",
+   "input": "invalid_input/locked_unknown.json",
+   "result": "invalid_input/locked_unknown.result_invalid.json",
+   "expected_exit": 3,
+   "args": [],
+   "description": "错误输入 locked_unknown，结果如实报 invalid"
+  },
+  {
+   "case": "invalid_locked_unknown_fake_ok",
+   "input": "invalid_input/locked_unknown.json",
+   "result": "s58_g3/expected.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "错误输入 locked_unknown，结果却给出 ok"
+  },
+  {
+   "case": "invalid_missing_name_reported",
+   "input": "invalid_input/missing_name.json",
+   "result": "invalid_input/missing_name.result_invalid.json",
+   "expected_exit": 3,
+   "args": [],
+   "description": "错误输入 missing_name，结果如实报 invalid"
+  },
+  {
+   "case": "invalid_missing_name_fake_ok",
+   "input": "invalid_input/missing_name.json",
+   "result": "s58_g3/expected.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "错误输入 missing_name，结果却给出 ok"
+  },
+  {
+   "case": "invalid_previous_unknown_student_reported",
+   "input": "invalid_input/previous_unknown_student.json",
+   "result": "invalid_input/previous_unknown_student.result_invalid.json",
+   "expected_exit": 3,
+   "args": [],
+   "description": "错误输入 previous_unknown_student，结果如实报 invalid"
+  },
+  {
+   "case": "invalid_previous_unknown_student_fake_ok",
+   "input": "invalid_input/previous_unknown_student.json",
+   "result": "s58_g3/expected.json",
+   "expected_exit": 1,
+   "args": [],
+   "description": "错误输入 previous_unknown_student，结果却给出 ok"
+  },
+  {
+   "case": "invalid_duplicate_key",
+   "input": "invalid_input/duplicate_key.json",
+   "result": "s58_g3/expected.json",
+   "expected_exit": 2,
+   "args": [],
+   "description": "输入 JSON 存在重复键，拒绝读取"
+  },
+  {
+   "case": "invalid_nan",
+   "input": "invalid_input/nan.json",
+   "result": "s58_g3/expected.json",
+   "expected_exit": 2,
+   "args": [],
+   "description": "输入含 NaN，拒绝读取"
+  },
+  {
+   "case": "invalid_gbk",
+   "input": "invalid_input/gbk.json",
+   "result": "s58_g3/expected.json",
+   "expected_exit": 2,
+   "args": [],
+   "description": "输入不是 UTF-8，拒绝读取"
+  },
+  {
+   "case": "missing_file",
+   "input": "invalid_input/not_exist.json",
+   "result": "s58_g3/expected.json",
+   "expected_exit": 2,
+   "args": [],
+   "description": "输入文件不存在"
+  }
+ ]
+}

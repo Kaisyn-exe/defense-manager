@@ -1,0 +1,51 @@
+{
+ "groups": [
+  {
+   "id": "G1",
+   "room": "模拟楼C1",
+   "teachers": [
+    "T1",
+    "T2",
+    "T3"
+   ],
+   "capacity": 5
+  },
+  {
+   "id": "G2",
+   "room": "模拟楼C2",
+   "teachers": [
+    "T4",
+    "T5",
+    "T6"
+   ],
+   "capacity": 5
+  }
+ ],
+ "students": [
+  {
+   "id": "001",
+   "name": "模拟偏1",
+   "advisor": "T1"
+  },
+  {
+   "id": "002",
+   "name": "模拟偏2",
+   "advisor": "T1"
+  },
+  {
+   "id": "003",
+   "name": "模拟偏3",
+   "advisor": "T1"
+  },
+  {
+   "id": "004",
+   "name": "模拟偏4",
+   "advisor": "T1"
+  },
+  {
+   "id": "005",
+   "name": "模拟偏5",
+   "advisor": "W1"
+  }
+ ]
+}

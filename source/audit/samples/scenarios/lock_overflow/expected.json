@@ -1,0 +1,8 @@
+{
+ "status": "infeasible",
+ "assignments": {},
+ "moved": [],
+ "issues": [
+  "组 G01 锁定了 22 名学生，超过容量 21"
+ ]
+}

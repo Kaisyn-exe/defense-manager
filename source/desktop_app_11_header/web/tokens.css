@@ -1,0 +1,28 @@
+:root {
+  --font-ui: -apple-system, BlinkMacSystemFont, "PingFang SC", "Segoe UI", "Microsoft YaHei UI", sans-serif;
+  --text: #202126;
+  --secondary: #63636a;
+  --muted: #878990;
+  --accent: #007aff;
+  --accent-text: #0066db;
+  --warning: #d76904;
+  --surface: #ffffff;
+  --sidebar: #f4f7fd;
+  --sidebar-solid: #edf2fc;
+  --selection: #267af51c;
+  --row-selected: #e9f3ff;
+  --divider: #eeeef0;
+  --search: #f3f4f6;
+  --segment: #ededf0;
+  --sheet: #f7f8fc;
+  --sidebar-width: 207px;
+  --toolbar-height: 69px;
+  --content-inset: 37px;
+  --row-height: 41px;
+  --student-row-height: 45px;
+  --grid-gap: 14px;
+  --card-radius: 14px;
+  --button-radius: 18px;
+  --popover-radius: 21px;
+  --sheet-radius: 24px;
+}
